@@ -1,6 +1,10 @@
 [build]
   publish = "public"
   functions = "netlify/functions"
+  # Deploys come from `netlify deploy --dir public` on the machine that holds the
+  # workspace, because site-data/ is gitignored (this repo is public). A git push
+  # would otherwise rebuild the site with no data and blank the dashboard.
+  ignore = "exit 0"
 
 [functions]
   included_files = ["site-data/**"]
