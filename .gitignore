@@ -1,0 +1,9 @@
+# Published data bundle — real content, never committed (repo is public)
+site-data/
+
+# Local deployment secrets
+.env
+.netlify/
+
+node_modules/
+.DS_Store

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Research Assistant — Wartsila USA</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+<!-- ── sign in ─────────────────────────────────────────────────────────── -->
+<section id="gate" class="gate">
+  <div class="gate-card">
+    <p class="eyebrow">Wartsila USA · BD Operations</p>
+    <h1>Research<br />Assistant</h1>
+    <p class="gate-lede">Private workspace for Sean Hughes and Dave Hynes. Enter your passphrase.</p>
+    <form id="login-form" autocomplete="off">
+      <label for="passphrase">Passphrase</label>
+      <input id="passphrase" name="passphrase" type="password" required autocomplete="current-password" autofocus />
+      <button type="submit" id="login-submit">Enter</button>
+      <p id="login-error" class="form-error" role="alert" hidden></p>
+    </form>
+  </div>
+  <p class="gate-foot">Deck approval and account pruning happen in the Telegram group. This is the read side.</p>
+</section>
+
+<!-- ── app ─────────────────────────────────────────────────────────────── -->
+<div id="app" class="app" hidden>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">
+        <strong>Research Assistant</strong>
+        <small id="brand-sub">Wartsila USA · Sean Hughes</small>
+      </span>
+    </div>
+    <nav class="topnav" aria-label="Sections">
+      <a href="#overview" data-view="overview">Overview</a>
+      <a href="#radar" data-view="radar">Radar</a>
+      <a href="#watchlist" data-view="watchlist">Watchlist</a>
+      <a href="#competitors" data-view="competitors">Competitors</a>
+      <a href="#digests" data-view="digests">Digests</a>
+      <a href="#decks" data-view="decks">Decks</a>
+      <a href="#attendees" data-view="attendees">Attendees</a>
+    </nav>
+    <div class="topbar-right">
+      <a id="telegram-btn" class="btn ghost" href="#" target="_blank" rel="noopener">Telegram</a>
+      <span id="role-chip" class="chip">member</span>
+      <button id="logout" class="btn ghost" type="button">Sign out</button>
+    </div>
+  </header>
+
+  <main id="main" class="main">
+    <div class="loading" id="loading">Loading workspace…</div>
+  </main>
+
+  <footer class="foot">
+    <span id="foot-published">—</span>
+    <span id="foot-role"></span>
+  </footer>
+</div>
+
+<!-- ── deck preview drawer ─────────────────────────────────────────────── -->
+<div id="viewer" class="viewer" hidden>
+  <div class="viewer-bar">
+    <strong id="viewer-title">Preview</strong>
+    <div class="viewer-actions">
+      <a id="viewer-download" class="btn" href="#">Download</a>
+      <button id="viewer-close" class="btn ghost" type="button">Close</button>
+    </div>
+  </div>
+  <iframe id="viewer-frame" title="Preview"></iframe>
+</div>
+
+<script src="/app.js" type="module"></script>
+</body>
+</html>
